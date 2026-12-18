@@ -242,101 +242,91 @@
 
     <div class="oe_row oe_spaced" style="padding: 0 40px;">
         <div class="oe_span12">
-            <style>
-                .aspl-faq {
-                    interpolate-size: allow-keywords;
-                }
-                .aspl-faq details {
-                    overflow: hidden;
-                    transition: background-color 0.35s ease, border-color 0.35s ease;
-                }
-                .aspl-faq details[open] {
-                    background-color: #ffffff !important;
-                    border-color: #011D45 !important;
-                }
-                .aspl-faq summary {
-                    list-style: none;
-                    display: flex;
-                    justify-content: space-between;
-                    align-items: center;
-                }
-                .aspl-faq summary::-webkit-details-marker {
-                    display: none;
-                }
-                .aspl-faq summary::after {
-                    content: "+";
-                    font-size: 20px;
-                    font-weight: 700;
-                    color: #011D45;
-                    margin-left: 12px;
-                    transition: transform 0.35s ease;
-                }
-                .aspl-faq details[open] summary::after {
-                    transform: rotate(45deg);
-                }
-                .aspl-faq details::details-content {
-                    transition: block-size 0.4s ease, content-visibility 0.4s ease allow-discrete, opacity 0.35s ease;
-                    block-size: 0;
-                    opacity: 0;
-                    overflow: hidden;
-                }
-                .aspl-faq details[open]::details-content {
-                    block-size: auto;
-                    opacity: 1;
-                }
-                .aspl-faq .faq-body {
-                    animation: asplFaqSlide 0.35s ease;
-                }
-                @keyframes asplFaqSlide {
-                    from { opacity: 0; transform: translateY(-6px); }
-                    to { opacity: 1; transform: translateY(0); }
-                }
-            </style>
-            <div class="aspl-faq" style="max-width: 840px; margin: 0 auto;">
-                <details style="margin-bottom: 12px; border: 1px solid #e5e7eb; border-radius: 6px; background-color: #F4F6F6; padding: 14px 18px;">
-                    <summary style="cursor: pointer; font-weight: 700; font-size: 15px; color: #011D45; outline: none;">
-                        Is this module compatible with both Odoo Community and Enterprise?
-                    </summary>
-                    <p class="faq-body" style="margin: 10px 0 0 0; color: #011D45; font-size: 14px; line-height: 1.6; opacity: 0.85;">
-                        Yes, Recruitment Extension is fully compatible with both Odoo Community and Enterprise editions.
-                    </p>
-                </details>
+            <div id="asplRecruitmentFaq" class="accordion" style="max-width: 840px; margin: 0 auto;">
+                <div class="card mb-2" style="border: 1px solid #e5e7eb; border-radius: 6px; overflow: hidden;">
+                    <div class="card-header p-0" id="faqHeading1" style="background-color: #F4F6F6; border: 0;">
+                        <a class="btn btn-block text-left d-flex justify-content-between align-items-center"
+                           data-toggle="collapse" data-bs-toggle="collapse"
+                           href="#faqCollapse1" data-target="#faqCollapse1" data-bs-target="#faqCollapse1"
+                           aria-expanded="true" aria-controls="faqCollapse1"
+                           style="padding: 14px 18px; font-weight: 700; font-size: 15px; color: #011D45; text-decoration: none; width: 100%; box-shadow: none;">
+                            <span>Is this module compatible with both Odoo Community and Enterprise?</span>
+                        </a>
+                    </div>
+                    <div id="faqCollapse1" class="collapse show" aria-labelledby="faqHeading1" data-parent="#asplRecruitmentFaq" data-bs-parent="#asplRecruitmentFaq">
+                        <div class="card-body" style="padding: 14px 18px; color: #334155; font-size: 14px; line-height: 1.6; background-color: #ffffff;">
+                            Yes, Recruitment Extension is fully compatible with both Odoo Community and Enterprise editions.
+                        </div>
+                    </div>
+                </div>
 
-                <details style="margin-bottom: 12px; border: 1px solid #e5e7eb; border-radius: 6px; background-color: #F4F6F6; padding: 14px 18px;">
-                    <summary style="cursor: pointer; font-weight: 700; font-size: 15px; color: #011D45; outline: none;">
-                        Which dependent modules are required to install Recruitment Extension?
-                    </summary>
-                    <p class="faq-body" style="margin: 10px 0 0 0; color: #4b5563; font-size: 14px; line-height: 1.6;">
-                        It depends on standard Odoo modules (<code>hr_recruitment</code>, <code>hr_recruitment_skills</code>, <code>website_hr_recruitment</code>, <code>calendar</code>) along with <strong>HR Documents Extension</strong> (<code>aspl_hr_document</code>).
-                    </p>
-                </details>
+                <div class="card mb-2" style="border: 1px solid #e5e7eb; border-radius: 6px; overflow: hidden;">
+                    <div class="card-header p-0" id="faqHeading2" style="background-color: #F4F6F6; border: 0;">
+                        <a class="btn btn-block text-left d-flex justify-content-between align-items-center collapsed"
+                           data-toggle="collapse" data-bs-toggle="collapse"
+                           href="#faqCollapse2" data-target="#faqCollapse2" data-bs-target="#faqCollapse2"
+                           aria-expanded="false" aria-controls="faqCollapse2"
+                           style="padding: 14px 18px; font-weight: 700; font-size: 15px; color: #011D45; text-decoration: none; width: 100%; box-shadow: none;">
+                            <span>Which dependent modules are required to install Recruitment Extension?</span>
+                        </a>
+                    </div>
+                    <div id="faqCollapse2" class="collapse" aria-labelledby="faqHeading2" data-parent="#asplRecruitmentFaq" data-bs-parent="#asplRecruitmentFaq">
+                        <div class="card-body" style="padding: 14px 18px; color: #334155; font-size: 14px; line-height: 1.6; background-color: #ffffff;">
+                            It depends on standard Odoo modules (<code>hr_recruitment</code>, <code>hr_recruitment_skills</code>, <code>website_hr_recruitment</code>, <code>calendar</code>) along with <strong>HR Documents Extension</strong> (<code>aspl_hr_document</code>).
+                        </div>
+                    </div>
+                </div>
 
-                <details style="margin-bottom: 12px; border: 1px solid #e5e7eb; border-radius: 6px; background-color: #F4F6F6; padding: 14px 18px;">
-                    <summary style="cursor: pointer; font-weight: 700; font-size: 15px; color: #011D45; outline: none;">
-                        Can candidate records be created automatically from incoming emails?
-                    </summary>
-                    <p class="faq-body" style="margin: 10px 0 0 0; color: #4b5563; font-size: 14px; line-height: 1.6;">
-                        Yes. Configure an Incoming Mail Server targeting the Candidate model, and incoming emails automatically create or update candidate profiles with resume attachments.
-                    </p>
-                </details>
+                <div class="card mb-2" style="border: 1px solid #e5e7eb; border-radius: 6px; overflow: hidden;">
+                    <div class="card-header p-0" id="faqHeading3" style="background-color: #F4F6F6; border: 0;">
+                        <a class="btn btn-block text-left d-flex justify-content-between align-items-center collapsed"
+                           data-toggle="collapse" data-bs-toggle="collapse"
+                           href="#faqCollapse3" data-target="#faqCollapse3" data-bs-target="#faqCollapse3"
+                           aria-expanded="false" aria-controls="faqCollapse3"
+                           style="padding: 14px 18px; font-weight: 700; font-size: 15px; color: #011D45; text-decoration: none; width: 100%; box-shadow: none;">
+                            <span>Can candidate records be created automatically from incoming emails?</span>
+                        </a>
+                    </div>
+                    <div id="faqCollapse3" class="collapse" aria-labelledby="faqHeading3" data-parent="#asplRecruitmentFaq" data-bs-parent="#asplRecruitmentFaq">
+                        <div class="card-body" style="padding: 14px 18px; color: #334155; font-size: 14px; line-height: 1.6; background-color: #ffffff;">
+                            Yes. Configure an Incoming Mail Server targeting the Candidate model, and incoming emails automatically create or update candidate profiles with resume attachments.
+                        </div>
+                    </div>
+                </div>
 
-                <details style="margin-bottom: 12px; border: 1px solid #e5e7eb; border-radius: 6px; background-color: #F4F6F6; padding: 14px 18px;">
-                    <summary style="cursor: pointer; font-weight: 700; font-size: 15px; color: #011D45; outline: none;">
-                        How does the public candidate onboarding portal work?
-                    </summary>
-                    <p class="faq-body" style="margin: 10px 0 0 0; color: #4b5563; font-size: 14px; line-height: 1.6;">
-                        HR sends a unique onboarding link to the selected candidate. The candidate fills in personal, education, experience, and identity documents online, and HR creates the Employee record in one click after verification.
-                    </p>
-                </details>
+                <div class="card mb-2" style="border: 1px solid #e5e7eb; border-radius: 6px; overflow: hidden;">
+                    <div class="card-header p-0" id="faqHeading4" style="background-color: #F4F6F6; border: 0;">
+                        <a class="btn btn-block text-left d-flex justify-content-between align-items-center collapsed"
+                           data-toggle="collapse" data-bs-toggle="collapse"
+                           href="#faqCollapse4" data-target="#faqCollapse4" data-bs-target="#faqCollapse4"
+                           aria-expanded="false" aria-controls="faqCollapse4"
+                           style="padding: 14px 18px; font-weight: 700; font-size: 15px; color: #011D45; text-decoration: none; width: 100%; box-shadow: none;">
+                            <span>How does the public candidate onboarding portal work?</span>
+                        </a>
+                    </div>
+                    <div id="faqCollapse4" class="collapse" aria-labelledby="faqHeading4" data-parent="#asplRecruitmentFaq" data-bs-parent="#asplRecruitmentFaq">
+                        <div class="card-body" style="padding: 14px 18px; color: #334155; font-size: 14px; line-height: 1.6; background-color: #ffffff;">
+                            HR sends a unique onboarding link to the selected candidate. The candidate fills in personal, education, experience, and identity documents online, and HR creates the Employee record in one click after verification.
+                        </div>
+                    </div>
+                </div>
 
-                <details style="margin-bottom: 12px; border: 1px solid #e5e7eb; border-radius: 6px; background-color: #F4F6F6; padding: 14px 18px;">
-                    <summary style="cursor: pointer; font-weight: 700; font-size: 15px; color: #011D45; outline: none;">
-                        How are interview timezones and cancellations handled?
-                    </summary>
-                    <p class="faq-body" style="margin: 10px 0 0 0; color: #4b5563; font-size: 14px; line-height: 1.6;">
-                        Interview invitation emails convert the scheduled date and time to the organizer's local timezone. Cancelling an interview archives the linked Calendar event and updates the round verdict to Cancelled.
-                    </p>
-                </details>
+                <div class="card mb-2" style="border: 1px solid #e5e7eb; border-radius: 6px; overflow: hidden;">
+                    <div class="card-header p-0" id="faqHeading5" style="background-color: #F4F6F6; border: 0;">
+                        <a class="btn btn-block text-left d-flex justify-content-between align-items-center collapsed"
+                           data-toggle="collapse" data-bs-toggle="collapse"
+                           href="#faqCollapse5" data-target="#faqCollapse5" data-bs-target="#faqCollapse5"
+                           aria-expanded="false" aria-controls="faqCollapse5"
+                           style="padding: 14px 18px; font-weight: 700; font-size: 15px; color: #011D45; text-decoration: none; width: 100%; box-shadow: none;">
+                            <span>How are interview timezones and cancellations handled?</span>
+                        </a>
+                    </div>
+                    <div id="faqCollapse5" class="collapse" aria-labelledby="faqHeading5" data-parent="#asplRecruitmentFaq" data-bs-parent="#asplRecruitmentFaq">
+                        <div class="card-body" style="padding: 14px 18px; color: #334155; font-size: 14px; line-height: 1.6; background-color: #ffffff;">
+                            Interview invitation emails convert the scheduled date and time to the organizer's local timezone. Cancelling an interview archives the linked Calendar event and updates the round verdict to Cancelled.
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </div>
